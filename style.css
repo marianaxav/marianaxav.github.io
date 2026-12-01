@@ -158,3 +158,10 @@ figcaption{color:var(--mute);font-size:14px;margin-top:10px}
 .row:hover h3{color:var(--gold)}
 .row:hover .arrow{transform:translateX(6px)}
 @media(max-width:760px){.row{grid-template-columns:minmax(0,1fr) 32px;gap:12px}.row>p{grid-column:1/-1;grid-row:2}}
+
+/* phone layout fix: let the stage grow with its phone instead of overlapping the text above */
+@media(max-width:600px){
+.stage{height:auto!important;padding:40px 0 28px}
+.phones{position:relative;left:auto;bottom:auto;transform:none;justify-content:center}
+.phone.mid{width:min(62vw,220px)}
+}
