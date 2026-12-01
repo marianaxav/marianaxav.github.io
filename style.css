@@ -138,3 +138,6 @@ figcaption{color:var(--mute);font-size:14px;margin-top:10px}
 .vid span{color:var(--mute);font-size:14px}
 @media(max-width:600px){.phones-row figure{width:180px}}
 .card[href]:hover{border-color:var(--gold)}
+.wrap.prose{max-width:1180px}
+.wrap.prose>*{max-width:720px}
+.wrap.prose>.team{max-width:720px}

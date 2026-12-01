@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event2All Case</title>
+<meta name="description" content="Case de Mariana Xavier: Event2All, app para organizar eventos, criado no Projeto Chefão da Gama Academy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.steps li{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px}
+.steps b{display:block;font-stretch:125%;font-size:18px;margin-bottom:6px}
+.steps span{color:var(--mute);font-size:15px}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.team div{border-top:2px solid var(--line);padding-top:12px}
+.team div.me{border-color:var(--gold)}
+.team b{font-size:28px;font-stretch:125%;display:block}
+.team span{color:var(--mute);font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.steps,.team{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">Mariana<span>.</span></a>
+    <ul>
+      <li><a href="index.html#cases">Cases</a></li>
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="case-hero band" style="padding-bottom:0">
+  <div class="wrap">
+    <p class="meta"><a href="index.html#cases">← Todos os cases</a></p>
+    <h1 style="margin-top:16px;max-width:14em">Event2All: um app para organizar o próprio evento</h1>
+    <p class="lead" style="margin-top:20px">Projeto Chefão da Gama Academy (XP 43), em que designers e devs criaram um produto do zero, da pesquisa ao protótipo testado com usuários.</p>
+    <div class="actions">
+      <a class="btn" href="https://www.figma.com/proto/exX9QlHGpYkzzOEjdJvLex/Projeto-Chef%C3%A3o-(Figma)?page-id=101%3A125787&amp;node-id=311%3A224088&amp;viewport=191%2C385%2C0.13&amp;scaling=scale-down&amp;starting-point-node-id=311%3A224088">Abrir o protótipo no Figma</a>
+      <a class="btn ghost" href="https://gamaxp43-g1.notion.site/Projeto-Chef-o-XP-43-b70ca8977e944a6a8fea0acd45ade2ae">Ver a documentação no Notion</a>
+    </div>
+    <dl class="facts">
+      <div><dt>Meu papel</dt><dd>Product Designer</dd></div>
+      <div><dt>Time</dt><dd>4 designers e 11 devs</dd></div>
+      <div><dt>Contexto</dt><dd>Bootcamp Gama Academy, 2022</dd></div>
+      <div><dt>Ferramentas</dt><dd>Figma, Notion, Google Forms e Maze</dd></div>
+    </dl>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap prose">
+    <h2>O desafio</h2>
+    <p><b>Problema:</b> ajudar na organização geral e financeira de eventos.</p>
+    <p><b>Público:</b> pessoas que querem organizar o próprio evento sem contratar uma pessoa ou agência especializada.</p>
+    <p>O time era multidisciplinar: quatro product designers, cinco devs front-end e seis devs back-end. Eu fiz parte do time de design, responsável por toda a frente de product design, da pesquisa ao protótipo testado.</p>
+    <div class="team">
+      <div class="me"><b>4</b><span>Product designers, incluindo eu</span></div>
+      <div><b>5</b><span>Devs front-end</span></div>
+      <div><b>6</b><span>Devs back-end</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap">
+    <div class="prose">
+      <h2>Como chegamos na solução</h2>
+      <p>Organizamos o trabalho em um Kanban e seguimos um processo de product design completo, documentado no Notion.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Entender</b><span>Desk research e benchmark de soluções de organização de eventos.</span></li>
+      <li><b>Definir</b><span>Matriz CSD e proto-persona para separar certezas, suposições e dúvidas.</span></li>
+      <li><b>Pesquisar</b><span>Pesquisa quantitativa no Google Forms para validar as hipóteses.</span></li>
+      <li><b>Testar</b><span>Protótipo navegável no Figma e teste de usabilidade no Maze.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>Pesquisa</h2>
+    <p>A matriz CSD e a proto-persona levantaram perguntas como: as pessoas usariam um organizador de eventos? Preferem contratar alguém ou fazer elas mesmas? O que usam hoje para organizar pequenos eventos? O que gostariam de ter no produto?</p>
+    <p>Com isso, definimos o objetivo da pesquisa: <b>entender se as pessoas preferem organizar o próprio evento e como gostariam de fazer isso.</b> O questionário perguntava se a pessoa já tinha organizado um evento, de que tipo e para quantas pessoas, o que considerava essencial no planejamento e o que gostaria de controlar durante a organização.</p>
+
+    <h3>A solução</h3>
+    <p>O Event2All reúne em um só lugar três frentes da organização de um evento:</p>
+    <ul>
+      <li><b>Eventos:</b> criar um evento e centralizar tudo sobre ele;</li>
+      <li><b>Orçamento:</b> registrar despesas e acompanhar quanto o evento está custando;</li>
+      <li><b>Convidados:</b> cadastrar convidados e acompanhar quem confirmou, quem não vai e quem ainda está em dúvida.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>Teste de usabilidade</h2>
+    <p>Validamos o protótipo com um teste não moderado no Maze, com três missões que cobriam os fluxos principais:</p>
+    <ul>
+      <li>adicionar um novo evento a partir da home;</li>
+      <li>adicionar uma despesa na aba de orçamento;</li>
+      <li>adicionar um convidado e marcar a presença dele como "talvez".</li>
+    </ul>
+    <p>No fim, os participantes avaliaram de 1 a 5 o quanto as missões foram trabalhosas, deram uma nota para a experiência com o app e podiam deixar comentários abertos, que viraram insights de melhoria.</p>
+
+    <div class="callout" style="margin-top:32px">
+      <p style="margin:0">A documentação completa, com benchmark, matriz CSD, persona, resultados da pesquisa e do teste de usabilidade, está no <a href="https://gamaxp43-g1.notion.site/Projeto-Chef-o-XP-43-b70ca8977e944a6a8fea0acd45ade2ae">Notion do projeto</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contato">
+  <div class="wrap">
+    <h2>Quer conversar sobre esse projeto?</h2>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/xaviermrs">LinkedIn<small>linkedin.com/in/xaviermrs</small></a>
+      <a href="mailto:marianax97@hotmail.com">E-mail<small>marianax97@hotmail.com</small></a>
+      <a href="https://wa.me/5511987526737">WhatsApp<small>+55 11 98752-6737</small></a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap next"><span>© 2026 Mariana Xavier</span><a href="explorar-palcos.html">Próximo case: Explorar Palcos →</a></div></footer>
+
+</body>
+</html>
