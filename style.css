@@ -127,3 +127,14 @@ figcaption{color:var(--mute);font-size:14px;margin-top:10px}
 .beam path{animation:glow 5s ease-in-out infinite alternate}
 @keyframes glow{from{opacity:.75}to{opacity:1}}
 }
+
+/* phone rows and videos */
+.phones-row{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 24px 0;background:radial-gradient(circle at 50% 0%,color-mix(in srgb,var(--gold) 22%,transparent),transparent 70%),var(--bg2);border:1px solid var(--line);border-radius:24px;margin-top:28px}
+.phones-row figure{margin:0;flex:0 0 auto;width:220px;scroll-snap-align:start}
+.phones-row img{border-radius:18px 18px 0 0;box-shadow:0 0 0 6px #2a2620}
+.phones-row figcaption{margin:12px 0 18px}
+.vid{display:flex;flex-direction:column;align-items:center;gap:10px}
+.vid video{width:min(100%,260px);border-radius:22px;box-shadow:0 0 0 6px #2a2620;background:#000;display:block}
+.vid span{color:var(--mute);font-size:14px}
+@media(max-width:600px){.phones-row figure{width:180px}}
+.card[href]:hover{border-color:var(--gold)}

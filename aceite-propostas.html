@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aceite de Propostas Case</title>
+<meta name="description" content="Case de Mariana Xavier: redesign do fluxo de aceite de propostas no app da Eshows para artistas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">Mariana<span>.</span></a>
+    <ul>
+      <li><a href="index.html#cases">Cases</a></li>
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="case-hero">
+  <div class="wrap">
+    <p class="meta"><a href="index.html#cases">← Todos os cases</a></p>
+    <h1 style="margin-top:16px;max-width:14em">Redesign do aceite de propostas</h1>
+    <p class="lead" style="margin-top:20px">Como transformei uma recusa sem volta em um caminho para resolver o problema, e deixei claras as informações que os artistas iam buscar no suporte.</p>
+    <dl class="facts">
+      <div><dt>Meu papel</dt><dd>UX/UI Designer do Squad de Artistas</dd></div>
+      <div><dt>Time</dt><dd>PM, designer sênior e devs</dd></div>
+      <div><dt>Produto</dt><dd>App da Eshows para artistas</dd></div>
+      <div><dt>Ferramentas</dt><dd>Figma</dd></div>
+    </dl>
+  </div>
+  <div class="stage" aria-hidden="true" style="height:clamp(360px,40vw,480px)">
+    <svg class="beam" viewBox="0 0 1000 500" preserveAspectRatio="none">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c13b" stop-opacity=".42"/><stop offset="1" stop-color="#f6c13b" stop-opacity=".04"/></linearGradient></defs>
+      <path d="M470 0 L530 0 L820 500 L180 500 Z" fill="url(#g)"/>
+    </svg>
+    <div class="floor"></div>
+    <div class="phones">
+      <div class="phone side"><img src="img/ap-sinalizar-valor.png" alt=""></div>
+      <div class="phone mid"><img src="img/ap-detalhes.png" alt=""></div>
+      <div class="phone side"><img src="img/ap-solicitada.png" alt=""></div>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap prose">
+    <h2>Contexto</h2>
+    <p>O fluxo de propostas é o coração do app da Eshows para artistas: é por ele que o contratante (uma casa de show, bar ou restaurante) formaliza a contratação e o artista aceita ou recusa o show. Na prática, muitas vezes os dois já tinham combinado tudo por WhatsApp, e a proposta no app servia para oficializar o acordo.</p>
+    <p>O pedido veio do time de produto do Squad de Artistas: melhorar a experiência do fluxo, deixar claras as informações da proposta e os benefícios disponíveis para o artista, com uma interface amigável e consistente.</p>
+
+    <h3>O problema</h3>
+    <ul>
+      <li><b>Informações faltando ou espalhadas.</b> A página da proposta não mostrava de forma padronizada o que o artista precisava saber sobre a casa, como equipamentos disponíveis, regras de consumação e fluxo de pagamento. As dúvidas iam parar no canal de atendimento.</li>
+      <li><b>Recusa sem volta.</b> Quando algum dado vinha diferente do combinado, o artista recusava a proposta, mesmo querendo fazer o show. A recusa encerrava aquela proposta, e o contratante precisava criar tudo de novo.</li>
+      <li><b>A saída existia, mas ninguém via.</b> O app já tinha uma opção para sinalizar inconsistências, mas ela não ficava clara no fluxo.</li>
+      <li><b>Inconsistência visual</b> entre as telas, reflexo da falta de padronização do produto.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>Objetivos</h2>
+    <ul>
+      <li><b>Padronizar a página da proposta</b>, organizando as informações da proposta e da casa para reduzir contatos no suporte.</li>
+      <li><b>Destacar a sinalização de problemas</b>, para que o artista resolva a divergência em vez de recusar, diminuindo o retrabalho e a carga no suporte.</li>
+      <li><b>Mostrar os benefícios com transparência</b>, deixando claro o que está disponível para o artista em cada proposta.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap">
+    <h2 style="margin-bottom:40px">A solução</h2>
+
+    <div class="prose">
+      <h3 style="margin-top:0">1. Uma página de proposta completa e padronizada</h3>
+      <p>O topo responde o essencial de uma vez: quem enviou a proposta, para qual projeto, qual é a casa, o status, a data e o horário, e os valores bruto e líquido. Logo abaixo, a seção "Outras informações" reúne o que antes gerava dúvidas no suporte: formação esperada, fluxo de pagamento da casa, se exige nota fiscal, equipamentos disponíveis, voltagem, regras de consumação e a descrição completa da proposta.</p>
+      <p>Quando a proposta tem pagamento garantido pela Eshows, um bloco explica o que isso significa e lembra o que o artista precisa fazer para manter a garantia.</p>
+    </div>
+    <div class="phones-row">
+      <figure><img src="img/ap-detalhes.png" alt="Topo da proposta com contratante, status, data e valores"><figcaption>Resumo da proposta</figcaption></figure>
+      <figure><img src="img/ap-informacoes.png" alt="Outras informações: formação, fluxo de pagamento, nota fiscal"><figcaption>Informações da casa</figcaption></figure>
+      <figure><img src="img/ap-termos.png" alt="Termos da plataforma, bloco de sinalizar problema e botões aceitar e recusar"><figcaption>Termos e decisão</figcaption></figure>
+    </div>
+
+    <div class="prose" style="margin-top:56px">
+      <h3 style="margin-top:0">2. Sinalizar antes de recusar</h3>
+      <p>No fim da página, antes dos botões de aceitar e recusar, o bloco "Algum problema que precise resolver?" convida o artista a sinalizar informações incorretas ou diferentes do combinado. Para aceitar, ele precisa confirmar que leu os principais termos da plataforma, resumidos em quatro pontos.</p>
+      <p>Ao sinalizar, o artista escolhe o tipo de problema, organizado em incompatibilidade com o contratante (valor, normas, tempo de show ou dados diferentes do combinado), incompatibilidade do projeto (formação, estilo ou ocasião) e outros motivos. Cada opção pede só o detalhe necessário: se o problema é o valor, por exemplo, ele informa quanto gostaria de receber. A proposta continua viva enquanto o problema é resolvido.</p>
+    </div>
+    <div class="split" style="margin-top:28px">
+      <div class="phones-row" style="margin-top:0">
+        <figure><img src="img/ap-sinalizar-lista.png" alt="Lista de tipos de problema para sinalizar"><figcaption>Tipos de problema</figcaption></figure>
+        <figure><img src="img/ap-sinalizar-valor.png" alt="Campo para informar o valor desejado"><figcaption>Detalhe do problema</figcaption></figure>
+      </div>
+      <div class="vid"><video src="video/sinalizar.mp4" poster="img/ap-sinalizar-lista.png" controls muted playsinline preload="metadata"></video><span>Protótipo: sinalizar um problema</span></div>
+    </div>
+
+    <div class="prose" style="margin-top:72px">
+      <h3 style="margin-top:0">3. Uma recusa que ainda oferece saída</h3>
+      <p>Ao tocar em recusar, um modal deixa claro o que acontece ("você não será mais considerado para esta oportunidade") e oferece, no mesmo lugar, a opção de sinalizar o problema. É o momento exato em que o artista está prestes a tomar uma decisão que talvez não queira.</p>
+      <p>Se ele seguir com a recusa, escolhe o motivo. Os motivos de indisponibilidade aproveitam a resposta para manter a agenda atualizada: em "Tenho outro show", por exemplo, o artista pode registrar data, horário e local do outro compromisso, o que enriquece o perfil dele, ou apenas recusar.</p>
+    </div>
+    <div class="split" style="margin-top:28px">
+      <div class="phones-row" style="margin-top:0">
+        <figure><img src="img/ap-recusa-modal.png" alt="Modal de confirmação de recusa com opção de sinalizar problema"><figcaption>Confirmação com alternativa</figcaption></figure>
+        <figure><img src="img/ap-motivos.png" alt="Lista de motivos de recusa"><figcaption>Motivos de recusa</figcaption></figure>
+        <figure><img src="img/ap-outro-show.png" alt="Formulário para registrar outro show na agenda"><figcaption>Agenda atualizada</figcaption></figure>
+      </div>
+      <div class="vid"><video src="video/recusa.mp4" poster="img/ap-recusa-modal.png" controls muted playsinline preload="metadata"></video><span>Protótipo: recusa de proposta</span></div>
+    </div>
+
+    <div class="prose" style="margin-top:72px">
+      <h3 style="margin-top:0">4. Aceite e benefícios visíveis</h3>
+      <p>Depois de aceitar, o artista escolhe a conta bancária que vai receber o cachê. Cada conta mostra seu status (validada, inválida ou com validação pendente) e a ação para resolver, como editar ou validar a conta.</p>
+      <p>Com a proposta aceita, a tela apresenta os benefícios disponíveis: antecipação do cachê, recebido no primeiro dia útil após o show, e garantia de pagamento. Antes de confirmar a antecipação, o artista vê a taxa de serviço, o valor que vai receber e, quando a casa exige nota fiscal, o aviso de que o pagamento só acontece depois do envio do documento. Se a antecipação já foi solicitada, a garantia aparece indisponível com a explicação do porquê.</p>
+    </div>
+    <div class="split" style="margin-top:28px">
+      <div class="phones-row" style="margin-top:0">
+        <figure><img src="img/ap-conta.png" alt="Seleção de conta bancária com status de validação"><figcaption>Conta bancária</figcaption></figure>
+        <figure><img src="img/ap-aceita.png" alt="Benefícios de antecipação e garantia de pagamento"><figcaption>Benefícios</figcaption></figure>
+        <figure><img src="img/ap-antecipacao.png" alt="Modal de antecipação com taxa e valor"><figcaption>Antecipação transparente</figcaption></figure>
+        <figure><img src="img/ap-solicitada.png" alt="Antecipação solicitada com confirmação"><figcaption>Solicitação confirmada</figcaption></figure>
+      </div>
+      <div class="vid"><video src="video/aceite.mp4" poster="img/ap-detalhes.png" controls muted playsinline preload="metadata"></video><span>Protótipo: aceite de proposta</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>A decisão central</h2>
+    <div class="callout">
+      <p style="margin:0">Em vez de criar um novo processo para reabrir propostas recusadas, a solução foi colocar a sinalização de problemas no caminho de quem ia recusar: no fim da página da proposta e dentro do próprio modal de recusa. Assim, o artista resolve a divergência sem encerrar a proposta, e o contratante não precisa recomeçar do zero.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>Como eu mediria o sucesso</h2>
+    <p>O novo fluxo começou a ser lançado em etapas enquanto outros processos internos eram estruturados. Para avaliar o impacto, eu acompanharia:</p>
+    <ul>
+      <li>contatos no suporte sobre equipamentos, consumação e pagamento da casa;</li>
+      <li>propostas recusadas que voltam a ser criadas pelo mesmo contratante;</li>
+      <li>uso de "Sinalizar problema" em comparação com a recusa;</li>
+      <li>adesão aos benefícios de antecipação e garantia de pagamento.</li>
+    </ul>
+
+    <h3>Aprendizados</h3>
+    <ul>
+      <li>O melhor lugar para oferecer uma alternativa é o momento em que a pessoa está prestes a tomar uma decisão difícil de desfazer.</li>
+      <li>Uma pergunta bem feita na recusa pode virar dado útil para o produto, como a agenda atualizada do artista.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band contact" id="contato">
+  <div class="wrap">
+    <h2>Quer conversar sobre esse case?</h2>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/xaviermrs">LinkedIn<small>linkedin.com/in/xaviermrs</small></a>
+      <a href="mailto:marianax97@hotmail.com">E-mail<small>marianax97@hotmail.com</small></a>
+      <a href="https://wa.me/5511987526737">WhatsApp<small>+55 11 98752-6737</small></a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap next"><span>© 2026 Mariana Xavier</span><a href="explorar-palcos.html">Próximo case: Explorar Palcos →</a></div></footer>
+
+</body>
+</html>
