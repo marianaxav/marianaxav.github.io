@@ -1,0 +1,129 @@
+/* VOICE   occasion: a designer's personal site, confident and warm
+   IDEA    a stage at night: dark room, one golden spotlight on the work
+   PICTURE app screens from the cases standing in a spotlight beam
+   COLOUR  near-black warm ground, off-white ink, golden yellow accent only for highlights
+   TYPE    Archivo expanded 800 for display + Archivo for text
+   LAYOUT  laptop: name and intro over a wide stage of phones; phone: name, stage, links */
+
+:root{color-scheme:dark;--bg:#100f0d;--bg2:#1a1814;--line:#2e2a23;--ink:#f3eee4;--mute:#b3ab9c;--gold:#f6c13b;--gold2:#ffdb7a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Archivo",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(48px,7vw,104px)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-family:"Archivo",sans-serif;font-stretch:125%;font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.logo span{color:var(--gold)}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:var(--mute);text-decoration:none;font-size:15px}
+.nav ul a:hover{color:var(--ink)}
+
+/* type */
+h1,h2,h3{font-stretch:125%;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,76px)}
+h2{font-size:clamp(30px,4vw,46px)}
+h3{font-size:22px;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--mute);max-width:36em}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--gold);color:#16130c;font-weight:700;text-decoration:none;font-size:16px;transition:background .2s}
+.btn:hover{background:var(--gold2)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--gold);background:transparent}
+
+/* stage */
+.hero{position:relative;padding-top:clamp(40px,6vw,80px);overflow:hidden}
+.hero .intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.hero .intro .lead{margin:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.stage{position:relative;margin-top:clamp(32px,5vw,56px);height:clamp(380px,44vw,520px)}
+.beam{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.floor{position:absolute;left:0;right:0;bottom:0;height:70px;background:radial-gradient(ellipse 50% 100% at 50% 100%,color-mix(in srgb,var(--gold) 26%,transparent),transparent 70%);border-bottom:1px solid var(--line)}
+.phones{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);display:flex;align-items:flex-end;gap:clamp(10px,2vw,28px)}
+.phone{width:clamp(130px,15vw,200px);border-radius:24px;padding:6px;background:#2a2620;box-shadow:0 0 0 1px #3d372d,0 24px 40px -18px #000;overflow:hidden}
+.phone img{border-radius:18px;width:100%}
+.phone.mid{width:clamp(150px,17.5vw,230px)}
+.phone.side{opacity:.82}
+
+/* cases */
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.sec-head p{color:var(--mute);margin:0;max-width:30em}
+.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--bg2);border:1px solid var(--line);border-radius:24px;overflow:hidden;text-decoration:none;color:var(--ink);transition:border-color .2s}
+.feat:hover{border-color:var(--gold)}
+.feat .art{position:relative;background:radial-gradient(circle at 50% 0%,color-mix(in srgb,var(--gold) 30%,transparent),transparent 65%),#15130f;display:flex;justify-content:center;align-items:flex-end;gap:16px;padding:36px 24px 0;min-height:340px;overflow:hidden}
+.feat .art img{width:min(42%,190px);border-radius:18px 18px 0 0;box-shadow:0 0 0 6px #2a2620}
+.feat .txt{padding:clamp(24px,3.5vw,44px);display:flex;flex-direction:column;gap:14px;justify-content:center}
+.meta{color:var(--mute);font-size:15px;margin:0}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.tags li{font-size:14px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.more{color:var(--gold);font-weight:700}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.card .soon{margin-top:auto;font-size:14px;color:var(--mute)}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;list-style:none;padding:0;margin:20px 0 0}
+.skills li{padding:12px 0;border-top:1px solid var(--line)}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{padding:18px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr);gap:2px}
+.timeline b{font-size:18px}
+.timeline span{color:var(--mute);font-size:15px}
+
+/* contact */
+.contact{background:var(--gold);color:#16130c}
+.contact h2{max-width:14em}
+.contact .links{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.contact a{display:inline-flex;flex-direction:column;min-height:48px;justify-content:center;padding:10px 20px;border-radius:16px;background:#16130c;color:var(--ink);text-decoration:none}
+.contact a small{color:var(--mute);font-size:13px}
+.contact a:hover{background:#2a2620}
+footer{padding:28px 0;color:var(--mute);font-size:14px}
+
+/* case page */
+.case-hero{padding-top:clamp(40px,6vw,80px)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:36px;border-top:1px solid var(--line)}
+.facts div{padding:16px 16px 16px 0}
+.facts dt{color:var(--mute);font-size:14px}
+.facts dd{margin:2px 0 0;font-weight:600}
+.prose{max-width:720px}
+.prose h2{margin:0 0 20px}
+.prose h3{margin:36px 0 12px}
+.prose ul{padding-left:1.2em;margin:0 0 1em}
+.prose li{margin-bottom:6px}
+.prose li::marker{color:var(--gold)}
+.sec{border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(32px,5vw,72px);align-items:start}
+.split .shot{position:sticky;top:96px}
+.shot{background:radial-gradient(circle at 50% 0%,color-mix(in srgb,var(--gold) 22%,transparent),transparent 70%),var(--bg2);border:1px solid var(--line);border-radius:24px;padding:28px 24px 0;display:flex;justify-content:center;align-items:flex-end;overflow:hidden}
+.shot img{width:min(100%,240px);border-radius:18px 18px 0 0;box-shadow:0 0 0 6px #2a2620}
+.shot.two{gap:16px}
+.shot.two img{width:min(48%,220px)}
+.fig{margin:24px 0 8px}
+.fig .box{background:#fff;border-radius:16px;padding:12px;overflow-x:auto}
+.fig .box img{min-width:560px;width:100%}
+figcaption{color:var(--mute);font-size:14px;margin-top:10px}
+.callout{background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:20px 24px}
+.next{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+
+@media(max-width:860px){
+.hero .intro,.feat,.about,.split{grid-template-columns:minmax(0,1fr)}
+.split .shot{position:static}
+.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+.grid2,.skills{grid-template-columns:minmax(0,1fr)}
+.phone.side{display:none}
+.phone.mid{width:190px}
+.stage{height:440px}
+.feat .art{min-height:280px}
+.nav ul a{padding:0 8px}
+}
+@media(prefers-reduced-motion:no-preference){
+.beam path{animation:glow 5s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.75}to{opacity:1}}
+}

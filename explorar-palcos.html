@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorar Palcos Case</title>
+<meta name="description" content="Case de Mariana Xavier: reformulação do Explorar Palcos, app da Eshows para artistas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">Mariana<span>.</span></a>
+    <ul>
+      <li><a href="index.html#cases">Cases</a></li>
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="case-hero">
+  <div class="wrap">
+    <p class="meta"><a href="index.html#cases">← Todos os cases</a></p>
+    <h1 style="margin-top:16px;max-width:14em">Reformulação do Explorar Palcos</h1>
+    <p class="lead" style="margin-top:20px">Como deixei as regras, as chances de match e o andamento das candidaturas visíveis para artistas no app da Eshows.</p>
+    <dl class="facts">
+      <div><dt>Meu papel</dt><dd>UX/UI Designer do Squad de Artistas</dd></div>
+      <div><dt>Time</dt><dd>PM, designer sênior e devs</dd></div>
+      <div><dt>Duração</dt><dd>Cerca de 3 semanas</dd></div>
+      <div><dt>Ferramentas</dt><dd>Figma e Miro</dd></div>
+    </dl>
+  </div>
+  <div class="stage" aria-hidden="true" style="height:clamp(360px,40vw,480px)">
+    <svg class="beam" viewBox="0 0 1000 500" preserveAspectRatio="none">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c13b" stop-opacity=".42"/><stop offset="1" stop-color="#f6c13b" stop-opacity=".04"/></linearGradient></defs>
+      <path d="M470 0 L530 0 L820 500 L180 500 Z" fill="url(#g)"/>
+    </svg>
+    <div class="floor"></div>
+    <div class="phones">
+      <div class="phone side"><img src="img/contratante.png" alt=""></div>
+      <div class="phone mid"><img src="img/tela-principal.png" alt=""></div>
+      <div class="phone side"><img src="img/candidaturas.png" alt=""></div>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap prose">
+    <h2>Contexto</h2>
+    <p>O Explorar Palcos é uma ferramenta do app da Eshows em que artistas encontram contratantes (casas de show, bares e restaurantes) e se candidatam para tocar neles. Funciona como uma vaga no LinkedIn: o artista demonstra interesse, mas a contratação depende de o contratante escolher aquele perfil.</p>
+
+    <h3>O problema</h3>
+    <p>Depois do lançamento, ficou claro que os artistas não entendiam a ferramenta. Muitos achavam que se candidatar garantia o show e se frustravam quando não eram chamados, o que gerava reclamações.</p>
+    <p>Além disso, a ferramenta tinha regras que não apareciam em lugar nenhum:</p>
+    <ul>
+      <li>cada projeto do artista (solo, duo, banda etc.) podia fazer <b>uma candidatura por mês</b>;</li>
+      <li>projetos com perfil incompleto não deveriam se candidatar, porque tinham menos chance de ser escolhidos;</li>
+      <li>depois de se candidatar, o artista não via o andamento: não sabia se o retorno estava pendente nem por que tinha sido recusado.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap">
+    <div class="prose">
+      <h2>Descoberta</h2>
+      <p>O ponto de partida foram as reclamações e o feedback que chegavam pelo suporte e pelo time comercial, que falava diretamente com os artistas. A partir disso, discuti o problema com o squad e mapeei os fluxos da ferramenta para entender como as telas deveriam se comportar em cada situação.</p>
+      <p><b>Fluxo padrão:</b> o artista acessa o Explorar Palcos pela Home, passa por uma tela explicativa com as regras e os benefícios da ferramenta, chega à lista de contratantes e, ao escolher um card, vai para a página de candidatura.</p>
+    </div>
+    <figure class="fig">
+      <div class="box"><img src="img/fluxo-padrao.png" alt="Fluxograma do fluxo padrão: Home, clique em Explorar Palcos, tela explicativa, tela padrão e página de candidatura"></div>
+      <figcaption>Fluxo padrão, mapeado no Miro.</figcaption>
+    </figure>
+    <div class="prose" style="margin-top:32px">
+      <p><b>Projetos com candidatura ou incompletos:</b> como um artista pode ter mais de um projeto, o fluxo verifica a situação de cada um. Se algum projeto já tem candidatura no mês ou está com o perfil incompleto, a tela avisa que ele não pode se candidatar e oferece um link para saber mais. Se nenhum projeto tem restrição, o fluxo segue normalmente.</p>
+    </div>
+    <figure class="fig">
+      <div class="box"><img src="img/fluxo-restricoes.png" alt="Fluxograma que verifica se o artista tem mais de um projeto e se algum está incompleto ou já tem candidatura"></div>
+      <figcaption>Fluxo para projetos com candidatura no mês ou com perfil incompleto.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>Objetivos</h2>
+    <ul>
+      <li>Explicar o que é a ferramenta e o que esperar dela</li>
+      <li>Deixar as regras de candidatura visíveis</li>
+      <li>Ajudar o artista a escolher contratantes com mais chance de match</li>
+      <li>Mostrar o perfil e o nível de concorrência de cada contratante</li>
+      <li>Dar transparência sobre o andamento e o resultado das candidaturas</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap">
+    <h2 style="margin-bottom:40px">A solução</h2>
+
+    <div class="split">
+      <div class="prose">
+        <h3 style="margin-top:0">1. Onboarding</h3>
+        <p>Na primeira visita, um carrossel curto apresenta a ferramenta ("Bem-vindo! É a hora de brilhar!") e explica como ela funciona. A regra mais importante aparece logo no início: cada projeto pode fazer apenas uma candidatura por mês. O artista pode marcar "Não exibir novamente" para ir direto à ferramenta nas próximas visitas.</p>
+      </div>
+      <div class="shot"><img src="img/onboarding.png" alt="Onboarding do Explorar Palcos explicando que cada projeto pode se candidatar uma vez por mês"></div>
+    </div>
+
+    <div class="split" style="margin-top:72px">
+      <div class="prose">
+        <h3 style="margin-top:0">2. Tela principal</h3>
+        <p>O topo mostra quantas candidaturas o artista ainda tem disponíveis no mês, com acesso direto a "Minhas candidaturas". Logo abaixo ficam os contratantes mais próximos (até 100 km), com busca por região ou estabelecimento, filtro e opção de favoritar.</p>
+        <p>Cada card reúne o que o artista precisa para decidir onde usar a candidatura do mês:</p>
+        <ul>
+          <li><b>tags de perfil do contratante:</b> frequência de contratação, se costuma dar feedback dentro do prazo e o nível de concorrência;</li>
+          <li><b>estilos musicais e formações</b> que aquele contratante costuma contratar;</li>
+          <li><b>quantos projetos do artista dão match</b> com ele.</li>
+        </ul>
+        <p>Assim o artista entende suas chances antes de se candidatar, e a frustração de "me candidatei e nunca fui chamado" diminui.</p>
+      </div>
+      <div class="shot"><img src="img/tela-principal.png" alt="Tela principal com contador de candidaturas e card do Bar Brahma com tags de concorrência"></div>
+    </div>
+
+    <div class="split" style="margin-top:72px">
+      <div class="prose">
+        <h3 style="margin-top:0">3. Página do contratante</h3>
+        <p>O artista escolhe com qual projeto quer se candidatar e vê na hora quanto aquele projeto combina com a casa (por exemplo, "4/4 competências correspondem à casa"). A página também reúne informações que antes ele não encontrava com facilidade, como a duração média dos shows e os estilos musicais. O botão "Aplicar candidatura" fica fixo no rodapé.</p>
+      </div>
+      <div class="shot"><img src="img/contratante.png" alt="Página do contratante com seletor de projeto e compatibilidade com a casa"></div>
+    </div>
+
+    <div class="split" style="margin-top:72px">
+      <div class="prose">
+        <h3 style="margin-top:0">4. Minhas candidaturas e acompanhamento</h3>
+        <p>As candidaturas ficam agrupadas por contratante, mostrando quais projetos foram aplicados a cada casa, o status e há quanto tempo foram enviadas.</p>
+        <p>Ao abrir uma candidatura, o artista vê o status explicado em linguagem simples. A tela foi pensada para três situações: <b>pendente</b>, <b>aprovada</b> e <b>recusada</b>. No caso de recusa, o artista passa a ver o motivo, algo que antes não aparecia em lugar nenhum.</p>
+        <p>No exemplo ao lado, a candidatura está pendente: a tela explica que o contratante ainda não analisou o material, avisa que o artista será notificado quando isso acontecer e aproveita a espera para dar uma dica, que é manter o perfil completo, porque é por ele que o contratante conhece o trabalho do artista.</p>
+      </div>
+      <div class="shot two"><img src="img/candidaturas.png" alt="Lista de candidaturas agrupadas por contratante"><img src="img/acompanhamento.png" alt="Acompanhamento de uma candidatura com feedback pendente"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>Uma decisão importante</h2>
+    <div class="callout">
+      <p>Durante as validações com a PM, surgiu a ideia de fazer uma mudança visual mais radical na ferramenta. Como um dos maiores problemas do app era a falta de padronização, defendi que a solução seguisse os componentes do Design System. Assim o Explorar Palcos ficaria consistente com o resto do produto e seria mais simples de implementar.</p>
+      <p style="margin:0">Depois da aprovação da PM, apresentei a solução para os diretores e sócios da empresa.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>Como eu mediria o sucesso</h2>
+    <p>Saí da Eshows enquanto o novo fluxo ainda era lançado em etapas. Para avaliar o impacto, eu acompanharia:</p>
+    <ul>
+      <li>reclamações e contatos no suporte sobre o Explorar Palcos;</li>
+      <li>taxa de candidaturas que resultam em show;</li>
+      <li>porcentagem de candidaturas feitas por projetos com perfil incompleto;</li>
+      <li>quantos artistas concluem o onboarding e voltam à ferramenta no mês seguinte.</li>
+    </ul>
+
+    <h3>Aprendizados</h3>
+    <ul>
+      <li>Uma funcionalidade pode estar tecnicamente pronta e ainda assim falhar se as regras dela não estiverem claras para quem usa.</li>
+      <li>Defender consistência com o Design System também é uma decisão de design, mesmo quando a vontade é inovar visualmente.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band contact" id="contato">
+  <div class="wrap">
+    <h2>Quer conversar sobre esse case?</h2>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/xaviermrs">LinkedIn<small>linkedin.com/in/xaviermrs</small></a>
+      <a href="mailto:marianax97@hotmail.com">E-mail<small>marianax97@hotmail.com</small></a>
+      <a href="https://wa.me/5511987526737">WhatsApp<small>+55 11 98752-6737</small></a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap next"><span>© 2026 Mariana Xavier</span><a href="index.html#cases">← Voltar para os cases</a></div></footer>
+
+</body>
+</html>
