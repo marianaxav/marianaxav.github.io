@@ -141,3 +141,20 @@ figcaption{color:var(--mute);font-size:14px;margin-top:10px}
 .wrap.prose{max-width:1180px}
 .wrap.prose>*{max-width:720px}
 .wrap.prose>.team{max-width:720px}
+
+/* contained home */
+.hero2{position:relative;padding-block:clamp(72px,11vw,150px) clamp(56px,8vw,110px);background:radial-gradient(ellipse 60% 70% at 85% 0%,color-mix(in srgb,var(--gold) 16%,transparent),transparent 70%);border-bottom:1px solid var(--line)}
+.hero2 h1{font-size:clamp(48px,9vw,112px);max-width:10em}
+.hero2 .role{font-stretch:125%;font-weight:600;font-size:clamp(22px,2.6vw,32px);margin:18px 0 22px;color:var(--ink);display:flex;align-items:center;gap:14px}
+.hero2 .role::before{content:"";width:48px;height:3px;background:var(--gold);border-radius:2px;flex:none}
+.now{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin:0 0 28px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 22%,transparent)}
+.list{border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) 40px;gap:32px;align-items:center;padding:32px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.row h3{margin-bottom:8px;transition:color .2s}
+.row p{margin:0}
+.row>p{color:var(--mute)}
+.row .arrow{font-size:26px;color:var(--gold);justify-self:end;transition:transform .2s}
+.row:hover h3{color:var(--gold)}
+.row:hover .arrow{transform:translateX(6px)}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr) 32px;gap:12px}.row>p{grid-column:1/-1;grid-row:2}}
