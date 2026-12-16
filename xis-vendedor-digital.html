@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xis, vendedor digital no WhatsApp Case</title>
+<meta name="description" content="Case de Mariana Xavier: design conversacional de um assistente de vendas com IA e fluxo guiado para um varejo de tecnologia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">Mariana<span>.</span></a>
+    <ul>
+      <li><a href="index.html#cases">Cases</a></li>
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="case-hero">
+  <div class="wrap">
+    <p class="meta"><a href="index.html#cases">← Todos os cases</a></p>
+    <p class="meta" style="margin-top:20px"><span class="tag">Conversacional</span></p>
+    <h1 style="margin-top:12px;max-width:14em">Xis, um vendedor digital no WhatsApp</h1>
+    <p class="lead" style="margin-top:20px">Como desenhei um assistente que entende o cliente com IA, guia a decisão com botões e leva até o pedido, medindo cada passo da conversa.</p>
+    <div class="actions"><a class="btn" href="https://miro.com/app/board/uXjVEJHDvwY=/" target="_blank" rel="noopener">Ver o fluxo no Miro ↗</a></div>
+    <dl class="facts">
+      <div><dt>Meu papel</dt><dd>Design conversacional, do conceito ao fluxo</dd></div>
+      <div><dt>Formato</dt><dd>Case técnico individual</dd></div>
+      <div><dt>Canais</dt><dd>WhatsApp e webchat</dd></div>
+      <div><dt>Ferramentas</dt><dd>Miro</dd></div>
+    </dl>
+  </div>
+  <div class="stage" aria-hidden="true" style="height:clamp(420px,44vw,520px)">
+    <svg class="beam" viewBox="0 0 1000 500" preserveAspectRatio="none">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c13b" stop-opacity=".42"/><stop offset="1" stop-color="#f6c13b" stop-opacity=".04"/></linearGradient></defs>
+      <path d="M470 0 L530 0 L820 500 L180 500 Z" fill="url(#g)"/>
+    </svg>
+    <div class="floor"></div>
+    <div class="phones">
+      <div class="phone side chat-phone">
+        <div class="chat">
+          <p class="msg bot">Não encontrei pedidos em aberto no seu cadastro. Me passa o número do pedido ou o seu CPF? 📦</p>
+          <p class="msg user">123.456.789-00</p>
+          <p class="msg bot">Seu pedido está a caminho, com entrega prevista para sexta. 🚚</p>
+        </div>
+      </div>
+      <div class="phone mid chat-phone">
+        <div class="chat">
+          <p class="msg user">Quero um notebook pra jogar, até uns 5 mil</p>
+          <p class="msg bot">Separei estas opções pra você 👇 Todas em estoque, em até 10x sem juros.</p>
+          <div class="card-mini"><b>Notebook A</b><span>R$ 4.799 · placa de vídeo dedicada</span></div>
+          <div class="card-mini"><b>Notebook B</b><span>R$ 4.599 · tela de 144 Hz</span></div>
+          <div class="qr"><span>Escolher</span><span>Comparar</span><span>Tirar dúvida</span></div>
+        </div>
+      </div>
+      <div class="phone side chat-phone">
+        <div class="chat">
+          <p class="msg bot">Oi! O notebook que você viu continua no seu carrinho, em até 10x sem juros. 😉 Quer finalizar?</p>
+          <div class="qr"><span>Retomar compra</span><span>Sair da lista</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap prose">
+    <h2>Contexto</h2>
+    <p>O desafio era propor um assistente virtual para aumentar as vendas de um varejo de tecnologia, aqui chamado de XPTO. A loja vende principalmente pelo site, tem uma única loja física e trabalha com quatro categorias: computadores e notebooks, hardware e componentes, periféricos, monitores e acessórios.</p>
+    <p>O case pedia premissas, indicadores de sucesso, o fluxograma completo e o racional das decisões. Como quase não havia dados sobre a empresa, deixei explícito o que era premissa e o que teria de ser validado com dados reais.</p>
+
+    <h3>O problema</h3>
+    <p>Tecnologia é compra pensada. Quem procura um notebook ou uma placa de vídeo costuma ter dúvidas de uso, de orçamento e de compatibilidade, e é a dúvida que trava a venda. Um bot que só despeja catálogo não resolve isso, e um bot 100% de IA é difícil de medir e pode inventar preço ou estoque.</p>
+
+    <h3>Premissas</h3>
+    <ul>
+      <li><b>O Xis é um canal de vendas,</b> não só de atendimento.</li>
+      <li><b>WhatsApp como canal principal,</b> com webchat como apoio. A conversa termina no checkout do site, com o carrinho já montado.</li>
+      <li><b>O Xis não inventa:</b> preço, estoque e condições de compra vêm sempre dos sistemas da loja.</li>
+      <li><b>Humano por escolha do cliente,</b> que pode pedir um atendente quando quiser.</li>
+      <li><b>Validação no início:</b> integrações e metas são confirmadas e calibradas com dados reais antes de prometer resultado.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>Persona e tom de voz</h2>
+    <p>Dei ao assistente um nome curto, fácil de lembrar e de escrever no WhatsApp: Xis. A ideia era que o cliente sentisse que conversa com um vendedor que entende do assunto, não com uma central de atendimento.</p>
+    <ul class="voice">
+      <li><b>Especialista acessível</b><span>Entende de tecnologia e explica em linguagem simples, sem jargão.</span></li>
+      <li><b>Adaptativo</b><span>Ajusta o nível de detalhe a quem está conversando, do leigo ao gamer.</span></li>
+      <li><b>Objetivo</b><span>Mensagens curtas, sempre com um próximo passo claro.</span></li>
+      <li><b>Honesto</b><span>Quando não sabe ou não tem, diz e oferece outra saída.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap">
+    <div class="prose">
+      <h2>Como o bot se organiza</h2>
+      <p>O modelo é híbrido: a IA identifica o que o cliente quer e o encaminha para jornadas guiadas, com passos definidos. Assim ela nunca fica solta, e cada escolha vira um dado mensurável.</p>
+    </div>
+    <figure class="diagram">
+      <svg viewBox="0 0 1000 330" role="img" aria-labelledby="d1t">
+        <title id="d1t">Entrada com IA e menu leva a quatro jornadas, que terminam no encerramento e na pesquisa de satisfação</title>
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3ab9c"/></marker></defs>
+        <g fill="none" stroke="#b3ab9c" stroke-width="1.5" marker-end="url(#ar)">
+          <path d="M190 140 C230 140 230 52 268 52"/><path d="M190 140 C230 140 230 112 268 112"/><path d="M190 140 C230 140 230 172 268 172"/><path d="M190 140 C230 140 230 232 268 232"/>
+          <path d="M488 52 C530 52 530 140 568 140"/><path d="M488 112 C530 112 530 140 568 140"/><path d="M488 172 C530 172 530 140 568 140"/><path d="M488 232 C530 232 530 140 568 140"/>
+          <path d="M768 140 L808 140"/>
+        </g>
+        <g font-family="Archivo, sans-serif" font-size="16" text-anchor="middle">
+          <rect x="20" y="100" width="170" height="80" rx="14" fill="#1a1814" stroke="#f6c13b"/>
+          <text x="105" y="135" fill="#f3eee4" font-weight="700">Entrada</text><text x="105" y="158" fill="#b3ab9c" font-size="14">IA + menu</text>
+          <rect x="270" y="30" width="218" height="44" rx="10" fill="#f6c13b"/><text x="379" y="58" fill="#16130c" font-weight="700">Ver produtos</text>
+          <rect x="270" y="90" width="218" height="44" rx="10" fill="#1a1814" stroke="#2e2a23"/><text x="379" y="118" fill="#f3eee4">Acompanhar pedido</text>
+          <rect x="270" y="150" width="218" height="44" rx="10" fill="#1a1814" stroke="#2e2a23"/><text x="379" y="178" fill="#f3eee4">Trocas e devoluções</text>
+          <rect x="270" y="210" width="218" height="44" rx="10" fill="#1a1814" stroke="#2e2a23"/><text x="379" y="238" fill="#f3eee4">Ajuda</text>
+          <rect x="570" y="100" width="198" height="80" rx="14" fill="#1a1814" stroke="#f6c13b"/>
+          <text x="669" y="135" fill="#f3eee4" font-weight="700">Encerramento</text><text x="669" y="158" fill="#b3ab9c" font-size="14">menu gancho</text>
+          <rect x="810" y="100" width="170" height="80" rx="14" fill="#1a1814" stroke="#2e2a23"/>
+          <text x="895" y="135" fill="#f3eee4" font-weight="700">Pesquisa</text><text x="895" y="158" fill="#b3ab9c" font-size="14">nota 1 a 5</text>
+          <text x="20" y="296" fill="#b3ab9c" font-size="14" text-anchor="start">Regras para o bot inteiro: inatividade · falha de API · duas tentativas · transbordo · mensagens ativas · sair</text>
+        </g>
+      </svg>
+    </figure>
+    <div class="prose">
+      <p>O encerramento funciona como um menu gancho: toda jornada termina perguntando se o cliente precisa de mais alguma coisa, com as opções de voltar ao início, falar com um atendente ou encerrar e responder a pesquisa. Ninguém fica sem saída.</p>
+      <a class="btn ghost" href="https://miro.com/app/board/uXjVEJHDvwY=/" target="_blank" rel="noopener">Ver o fluxo completo no Miro ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap">
+    <div class="prose">
+      <h2>A jornada de compra</h2>
+      <p>Ver produtos é o coração do case. Antes de mostrar o catálogo, o Xis pergunta para que o cliente vai usar e quanto quer investir. A IA transforma a resposta livre em filtros de busca, e o cliente vê só o que faz sentido para ele.</p>
+    </div>
+    <div class="split" style="margin-top:28px">
+      <ol class="steps">
+        <li><b>Entender</b><span>Categoria e uma pergunta aberta sobre uso e orçamento, com exemplos que mudam conforme a categoria.</span></li>
+        <li><b>Recomendar</b><span>Até 3 produtos em estoque, com parcelamento. No WhatsApp, o catálogo de produtos; no webchat, um carrossel.</span></li>
+        <li><b>Decidir</b><span>Escolher, comparar lado a lado, ver mais opções ou tirar dúvida. A IA responde só com dados do catálogo.</span></li>
+        <li><b>Carrinho</b><span>Preço e estoque validados antes de adicionar, e um complemento compatível, como um mouse para o notebook.</span></li>
+        <li><b>Entrega</b><span>Frete e prazo pelo CEP. Se o cliente estiver perto da loja física, aparece a retirada grátis.</span></li>
+        <li><b>Checkout</b><span>Preço e estoque revalidados, e o link do site com o carrinho montado, junto com o pedido de opt-in para avisos.</span></li>
+      </ol>
+      <div class="chat-card" aria-label="Exemplo de conversa">
+        <div class="chat">
+          <p class="msg bot">Boa escolha! Me conta pra que você vai usar e quanto quer investir. Pode ser algo como "jogos pesados até R$ 5 mil".</p>
+          <p class="msg user">Jogar e editar vídeo, até 5 mil</p>
+          <p class="sys">uso · orçamento → filtros da busca</p>
+          <p class="msg bot">Separei estas opções pra você 👇</p>
+          <p class="sys">evento: produtos_apresentados</p>
+          <p class="msg user">Escolher o Notebook A</p>
+          <p class="msg bot">Quer levar junto um mouse sem fio? Combina com seu notebook e sai por R$ 89. 😉</p>
+          <div class="qr"><span>Quero</span><span>Agora não</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="prose" style="margin-top:40px">
+      <p>As exceções também têm caminho: se o preço mudou entre a escolha e o link, o Xis avisa e oferece alternativas; se não há produto compatível, ele sugere opções parecidas ou oferece avisar quando o item voltar ao estoque.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>A decisão central</h2>
+    <div class="callout">
+      <p style="margin:0"><b>IA para entender, botões para decidir.</b> O cliente escreve do jeito dele em qualquer ponto da conversa, e a IA entende. Mas as escolhas que mexem com dinheiro ou consentimento, como produto, entrega, complemento e opt-in, são sempre botões ou listas: mais rápidos para o cliente e fáceis de medir para o negócio.</p>
+    </div>
+
+    <h3>Outras decisões</h3>
+    <ul>
+      <li><b>Entender o uso antes de mostrar opções,</b> porque catálogo demais trava a decisão.</li>
+      <li><b>Dados sempre dos sistemas, revalidados,</b> porque preço ou estoque errado quebra a confiança e a venda.</li>
+      <li><b>Checkout no site, com carrinho montado,</b> para usar o pagamento que o cliente já conhece, sem criar um atrito novo.</li>
+      <li><b>Mensagens ativas só com opt-in e com limite</b> de uma comercial por semana, para recuperar vendas sem virar spam.</li>
+      <li><b>Humano sempre ao alcance:</b> o cliente pode pedir um atendente a qualquer momento ou escolher no encerramento, e o bot nunca transfere sozinho.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>Os detalhes que seguram a conversa</h2>
+    <ul>
+      <li><b>Sempre duas tentativas.</b> Quando o bot não entende, quando não encontra o pedido ou quando uma API falha, ele tenta de novo uma vez. Na segunda falha, leva ao encerramento, nunca a um loop.</li>
+      <li><b>Inatividade.</b> Dois lembretes, com 30 minutos entre eles. Sem resposta, a conversa fecha sem pesquisa, o contexto fica salvo e o abandono é registrado na etapa em que aconteceu.</li>
+      <li><b>Privacidade.</b> Aviso de privacidade no primeiro contato. O CPF só é pedido quando o cliente não tem o número do pedido, e a mensagem diz para que ele será usado.</li>
+      <li><b>Saída rápida.</b> Se o cliente digita "sair", o Xis se despede e encerra sem pesquisa.</li>
+      <li><b>Variáveis e eventos dentro da jornada.</b> Cada dado gravado e cada evento de medição aparece como um passo do fluxo, então dá para ver exatamente onde cada indicador nasce.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap prose">
+    <h2>Como eu mediria o sucesso</h2>
+    <p>Sem a linha de base da loja, qualquer meta seria inventada. Por isso, defini o que acompanhar e de onde vem cada número. O indicador principal é a receita gerada pelo Xis, comparada a um grupo de controle que segue sem o bot, para separar venda nova de venda que só mudou de canal.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Indicador</th><th>O que mede</th><th>Evento no fluxo</th></tr></thead>
+        <tbody>
+          <tr><td>Conversão</td><td>Conversas de compra que terminam em pedido</td><td><code>pedido_confirmado</code></td></tr>
+          <tr><td>Ticket médio</td><td>Valor do pedido e aceite do complemento</td><td><code>venda_complementar</code></td></tr>
+          <tr><td>Recuperação de carrinho</td><td>Lembretes que viram compra</td><td><code>carrinho_recuperado</code></td></tr>
+          <tr><td>Satisfação</td><td>Notas de 1 a 5 para atendimento e resolução</td><td><code>nota_atendimento</code></td></tr>
+          <tr><td>Autosserviço</td><td>Atendimentos resolvidos sem humano</td><td><code>transbordo_humano</code></td></tr>
+          <tr><td>Abandono</td><td>Conversas encerradas por inatividade, por etapa</td><td><code>conversa_abandonada</code></td></tr>
+          <tr><td>Não compreensão</td><td>Vezes em que o Xis não entendeu o cliente</td><td><code>estouro_tentativas</code></td></tr>
+          <tr><td>Opt-out</td><td>Saídas da lista de mensagens ativas</td><td><code>optout_mensagens</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Aprendizados</h3>
+    <ul>
+      <li>Colocar eventos e variáveis dentro da jornada deixa o fluxo maior, mas faz a medição nascer junto com o design, e não depois.</li>
+      <li>Um padrão repetido, como as duas tentativas, simplifica tanto o fluxo quanto a explicação dele.</li>
+      <li>Num fluxo grande, contar a jornada como a história de um cliente funciona melhor do que descrever caixa por caixa.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band contact" id="contato">
+  <div class="wrap">
+    <h2>Quer conversar sobre esse case?</h2>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/xaviermrs">LinkedIn<small>linkedin.com/in/xaviermrs</small></a>
+      <a href="mailto:marianax97@hotmail.com">E-mail<small>marianax97@hotmail.com</small></a>
+      <a href="https://wa.me/5511987526737">WhatsApp<small>+55 11 98752-6737</small></a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap next"><span>© 2026 Mariana Xavier</span><a href="explorar-palcos.html">Próximo case: Explorar Palcos →</a></div></footer>
+
+</body>
+</html>
